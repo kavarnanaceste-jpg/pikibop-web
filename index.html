@@ -91,6 +91,21 @@ button{font:inherit;cursor:pointer}
 .lista span{flex:1;min-width:0}.lista i{display:block;font-style:normal;font-size:12px;color:#cfc4d6}
 .lista b{background:var(--bop);color:var(--noc);border-radius:12px;padding:13px 16px;font-weight:800}
 .lista button{border:0;background:none;color:#cfc4d6;min-height:44px;padding:0 4px;font-size:14px}
+.bok{display:none}
+@media(min-width:1180px){
+.lista{display:none}
+main .col{position:relative}
+.bok{display:block;position:absolute;top:0;bottom:0;width:220px;font-family:var(--sans)}
+.bok.vlevo{right:calc(100% + 16px)}.bok.vpravo{left:calc(100% + 16px)}
+.bok a{position:sticky;top:24px;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;text-decoration:none;padding:16px;line-height:1.25;font-size:16px}
+.bok small{font-size:13px;font-weight:500}
+.bok b{font-size:23px;font-weight:800;letter-spacing:-.02em;line-height:1.12;margin:10px 0 14px}
+.bok img{display:block;width:100%;height:auto}
+.bok strong{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:14px 0 12px}
+.bok i{font-style:normal;font-weight:800;font-size:18px;text-align:center;padding:15px 10px;border-radius:14px}
+.vlevo a{background:var(--noc);color:var(--krem)}.vlevo img{width:74%;margin:0 auto}.vlevo i{background:var(--bop);color:var(--noc)}
+.vpravo a{background:var(--bop);color:var(--noc)}.vpravo img{border-radius:14px}.vpravo i{background:var(--noc);color:var(--krem)}
+}
 @media(min-width:720px){
 .noc .in{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto auto 1fr;align-content:stretch;justify-items:start;text-align:left;column-gap:50px;padding:34px 30px}
 .noc small{grid-column:1/-1}.noc h3{grid-area:3/1}.noc .pytel{grid-area:2/2/6/3;height:min(72svh,640px);align-self:center;justify-self:center}
@@ -107,6 +122,9 @@ button{font:inherit;cursor:pointer}
 <main>
 <article>
 <div class="col">
+<aside class="bok vlevo" aria-label="Reklama"><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/brazilie-santos/?baleni=1kg&amp;utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=silvestr2026-vlevo&amp;utm_content=vlevo"><small>Reklamní sdělení</small><b>Kilo kávy neshoří.</b><img src="santos-1kg.webp" width="643" height="1000" loading="lazy" alt="Brazílie Santos, 1 kg"><strong>780 Kč</strong><i>Koupit</i></a></aside>
+<aside class="bok vpravo" aria-label="Reklama"><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/prislusenstvi/aeropress-original/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=silvestr2026-vpravo&amp;utm_content=vpravo"><small>Reklamní sdělení</small><b>Lepší káva za dvě minuty.</b><img src="aeropress-original.webp" width="700" height="700" loading="lazy" alt="AeroPress Original"><strong>790 Kč</strong><i>Koupit</i></a></aside>
+
 <h1>Nechte lidi odpalovat ohňostroje. Aspoň uvidíme, kdo je kdo.</h1>
 <p class="meta">Pikibop, 30. prosince 2026</p>
 
@@ -147,6 +165,9 @@ button{font:inherit;cursor:pointer}
 </div>
 </aside>
 <div class="col">
+<aside class="bok vlevo" aria-label="Reklama"><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/brazilie-santos/?baleni=1kg&amp;utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=silvestr2026-vlevo&amp;utm_content=vlevo"><small>Reklamní sdělení</small><b>Kilo kávy neshoří.</b><img src="santos-1kg.webp" width="643" height="1000" loading="lazy" alt="Brazílie Santos, 1 kg"><strong>780 Kč</strong><i>Koupit</i></a></aside>
+<aside class="bok vpravo" aria-label="Reklama"><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/prislusenstvi/aeropress-original/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=silvestr2026-vpravo&amp;utm_content=vpravo"><small>Reklamní sdělení</small><b>Lepší káva za dvě minuty.</b><img src="aeropress-original.webp" width="700" height="700" loading="lazy" alt="AeroPress Original"><strong>790 Kč</strong><i>Koupit</i></a></aside>
+
 
 <h2>Zvláštní věc na slušných lidech</h2>
 <p>Většina těch, kdo o půlnoci škrtnou, jsou slušní lidé. Podrží dveře. Po desáté ztlumí televizi. Kdyby jim někdo řekl, že sousedka má strach, zajdou se zeptat, jestli něco nepotřebuje.</p>
