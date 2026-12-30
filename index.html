@@ -57,13 +57,10 @@ button{font:inherit;cursor:pointer}
 .noc small{color:#cfc4d6}
 .noc h3{font-size:clamp(38px,10.5vw,76px)}
 .noc .pytel{display:block;height:min(37svh,430px);width:auto}
-.noc .pytel.hop{animation:hop .7s cubic-bezier(.2,.8,.2,1)}
-@keyframes hop{35%{transform:translateY(-18px) rotate(-2deg)}}
 .noc .cena{font-size:18px;margin:0;text-wrap:balance}
-.noc .cena strong{display:block;margin-top:6px;font-size:clamp(25px,6.8vw,34px);letter-spacing:-.02em;line-height:1.15}
+.noc .cena strong{display:block;margin-bottom:6px;font-size:clamp(25px,6.8vw,34px);letter-spacing:-.02em;line-height:1.15}
 .noc .akce{display:grid;gap:12px;width:100%;max-width:430px}
 .noc .cta{background:var(--bop);color:var(--noc)}
-.noc .odpal{min-height:54px;border-radius:16px;border:2px solid #8a7a96;background:none;color:var(--krem);font-weight:700;font-size:18px}
 .noc :focus-visible,.lista :focus-visible{outline-color:#fff}
 .den{background:var(--bop);color:var(--noc);margin:60px 0 0}
 .den .in{max-width:1080px;margin:0 auto;padding:30px 20px 44px;display:grid;gap:24px}
@@ -94,7 +91,7 @@ button{font:inherit;cursor:pointer}
 .sdilet div{grid-template-columns:1fr 1fr 1fr}
 .lista{justify-content:center}.lista a{max-width:640px}}
 @media(max-width:719px){.noc .spod{display:grid;gap:16px;justify-items:center;width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.noc .pytel.hop{animation:none}.lista{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lista{transition:none}}
 </style>
 </head>
 <body>
@@ -130,13 +127,12 @@ button{font:inherit;cursor:pointer}
 <canvas aria-hidden="true"></canvas>
 <div class="in">
 <small>Reklamní sdělení</small>
-<h3>Tady ho máš. Vidíš ho jen ty.</h3>
+<h3>Raketa shoří za pár vteřin. Kilo kávy ne.</h3>
 <img class="pytel" src="santos-1kg.webp" width="643" height="1000" alt="Sáček kávy Brazílie Santos, 1 kg">
 <div class="spod">
-<p class="cena">Raketa shoří za pár vteřin. Kilo kávy ne.<strong>Brazílie Santos, 1 kg za 780 Kč</strong></p>
+<p class="cena"><strong>Brazílie Santos, 1 kg za 780 Kč</strong>Jediná rána je, když ti spadne pytlík.</p>
 <div class="akce">
 <a class="cta" rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/brazilie-santos/?baleni=1kg&amp;utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=silvestr2026-nahore&amp;utm_content=nahore">Koupit kilo kávy</a>
-<button class="odpal" type="button">Odpálit tichý ohňostroj</button>
 </div>
 </div>
 </div>
@@ -148,6 +144,11 @@ button{font:inherit;cursor:pointer}
 <p>A pak přijde jedna noc a ti samí lidé udělají něco, co by jindy nikomu neprošlo. Proč zrovna tehdy? Nabízí se tradice. Jenže k tradici patří i přípitek, a ten v noci nikoho nevzbudí.</p>
 <p>Mám jednodušší vysvětlení. Rána ve tmě nemá podpis. Nikdo nepřijde a neřekne: to jsi byl ty.</p>
 <p>(Ano, ani tenhle text není podepsaný občanským jménem. Zato ho můžeš kdykoli zavřít.)</p>
+
+<h2>Pár čísel, ať to není jen pocit</h2>
+<p>Ohňostroje planetu nezničí. V Německu, kde to mají spočítané, dělají <a href="https://www.umweltbundesamt.de/node/16747">asi jedno procento ročních emisí prachu</a>. Kdo říká něco jiného, přehání.</p>
+<p>Většina z toho ale spadne do jediné noci. V první hodině nového roku tam ve velkých městech <a href="https://www.umweltbundesamt.de/node/120357">není výjimkou kolem 1 000 mikrogramů prachu na metr krychlový</a>. Sluch si tam podle úřadu pro životní prostředí o Silvestru poškodí asi 8 000 lidí ročně. Nejblíž přitom stojí ten, kdo odpaluje, a hned vedle něj jeho děti.</p>
+<p>U nás se navíc pyrotechnika kromě nejslabší kategorie F1, třeba prskavek, <a href="https://policie.gov.cz/clanek/silvestr-na-melnicku-jak-se-letos-meni-pravidla-pro-pyrotechniku.aspx">nesmí odpalovat do 250 metrů od nemocnic, domovů pro seniory, útulků, zoo nebo chovů zvířat</a>. Obec může vyhláškou zakázat víc.</p>
 
 <h2>Udělej, jak chceš</h2>
 <p>Myslím to vážně. Zákaz by odpověděl za tebe, takhle si odpovíš sám. Nikdo ti u plotu stát nebude a ráno se tě nikdo na nic nezeptá.</p>
@@ -168,7 +169,7 @@ button{font:inherit;cursor:pointer}
 <div class="in">
 <div class="txt">
 <small>Reklamní sdělení</small>
-<h3>Raketa má jednu noc. AeroPress každé ráno.</h3>
+<h3>Do nového roku něco tiššího.</h3>
 <p>AeroPress Original za 790 Kč v <span style="white-space:nowrap">e-shopu</span> Kavárna na cestě. Káva za dvě minuty, sousedi spí dál.</p>
 <a class="cta" rel="sponsored" href="https://www.kavarnanaceste.cz/shop/prislusenstvi/aeropress-original/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=silvestr2026-dole&amp;utm_content=dole">Koupit AeroPress</a>
 </div>
@@ -211,14 +212,12 @@ function krok(){x.clearRect(0,0,W,H);
   x.globalAlpha=Math.min(1,p.z*1.4);x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2.6,0,6.283);x.fill();x.globalAlpha=1;return true});
  if(rakety.length||cast.length)requestAnimationFrame(krok);else{bezi=0;x.clearRect(0,0,W,H)}}
 function odpal(n){rozmer();
- if(klid){x.clearRect(0,0,W,H);for(var j=0;j<4;j++)vybuch(W*(.15+.23*j),H*(.18+.12*(j%2)));cast.forEach(function(p){x.fillStyle=p.c;x.beginPath();x.arc(p.x+p.a*24,p.y+p.b*24,2.6,0,6.283);x.fill()});cast=[];return}
  for(var i=0;i<n;i++)rakety.push({x:W*(.1+Math.random()*.8),y:H,cil:H*(.1+Math.random()*.35),cekej:i*20});
  if(!bezi){bezi=1;requestAnimationFrame(krok)}}
-$('.odpal').addEventListener('click',function(){odpal(9);var p=$('.pytel');p.classList.remove('hop');void p.offsetWidth;p.classList.add('hop');this.textContent='Ještě jednou'});
 /* První rakety samy při příchodu, spodní lišta jen mezi oběma bannery */
 var l=$('.lista'),zavreno=false,prvni=true;
 if('IntersectionObserver' in window){
- new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&prvni){prvni=false;o.disconnect();if(!klid)odpal(4)}},{threshold:.5}).observe($('.noc'));}
+ new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&prvni){prvni=false;o.disconnect();if(!klid)odpal(8)}},{threshold:.5}).observe($('.noc'));}
 function lista(){var a=$('#reklama').getBoundingClientRect(),d=$('#reklama-dole').getBoundingClientRect();l.classList.toggle('je',!zavreno&&a.bottom<0&&d.top>innerHeight)}
 addEventListener('scroll',lista,{passive:true});addEventListener('resize',lista);lista();
 l.querySelector('button').addEventListener('click',function(){zavreno=true;l.classList.remove('je')});
