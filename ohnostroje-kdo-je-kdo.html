@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nechte lidi odpalovat ohňostroje. Aspoň uvidíme, kdo je kdo.</title>
 <meta name="description" content="Jedna otázka na Silvestra. Vypadá nevinně a má jen dvě možné odpovědi.">
-<link rel="canonical" href="https://pikibop.com/nechte-lidi-odpalovat-ohnostroje">
-<meta property="og:url" content="https://pikibop.com/nechte-lidi-odpalovat-ohnostroje">
+<link rel="canonical" href="https://pikibop.com/ohnostroje-kdo-je-kdo">
+<meta property="og:url" content="https://pikibop.com/ohnostroje-kdo-je-kdo">
 <meta property="og:site_name" content="Pikibop">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="cs_CZ">
@@ -188,7 +188,7 @@ main .col{position:relative}
 <h2>Jak by odpověděli tvoji přátelé?</h2>
 <div>
 <a data-sit="threads" href="https://www.threads.net/intent/post">Zeptat se na Threads</a>
-<a data-sit="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpikibop.com%2Fnechte-lidi-odpalovat-ohnostroje">Sdílet na Facebook</a>
+<a data-sit="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpikibop.com%2Fohnostroje-kdo-je-kdo">Sdílet na Facebook</a>
 <button type="button" data-kopie>Zkopírovat odkaz</button>
 </div>
 </section>
@@ -229,10 +229,10 @@ v.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
  stav.innerHTML='<a href="#'+(volba==='Ano'?'jestli-ano':'jestli-ne')+'">Přečti si, co to o tobě říká</a>';sdileni()});
 /* Sdílení */
 function sdileni(){var t='Kdyby tvůj ohňostroj neviděl a neslyšel nikdo cizí, koupil by sis ho?'+(volba?' Já: '+volba.toLowerCase()+'.':'');
- $('[data-sit=threads]').href='https://www.threads.net/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent('https://pikibop.com/nechte-lidi-odpalovat-ohnostroje?utm_source=threads')}
+ $('[data-sit=threads]').href='https://www.threads.net/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent('https://pikibop.com/ohnostroje-kdo-je-kdo?utm_source=threads')}
 sdileni();
 $('[data-kopie]').addEventListener('click',function(){var b=this;
- (navigator.clipboard?navigator.clipboard.writeText('https://pikibop.com/nechte-lidi-odpalovat-ohnostroje'):Promise.reject()).then(function(){b.textContent='Zkopírováno'},function(){b.textContent='pikibop.com'})});
+ (navigator.clipboard?navigator.clipboard.writeText('https://pikibop.com/ohnostroje-kdo-je-kdo'):Promise.reject()).then(function(){b.textContent='Zkopírováno'},function(){b.textContent='pikibop.com'})});
 /* Tichý ohňostroj */
 var c=$('.noc canvas'),x=c.getContext('2d'),W,H,cast=[],rakety=[],bezi=0,barvy=['#FF5235','#8D6BFF','#D9A066','#FFB38A'];
 function rozmer(){var d=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
