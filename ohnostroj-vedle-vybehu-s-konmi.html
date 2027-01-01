@@ -140,7 +140,7 @@ main .col{position:relative}
 <p>Jestli ti lidé stáli uvnitř, nebo venku, nevíme. Známe jen to, co napsal statek. Policie si podle něj zapsala pár jmen a telefonů.</p>
 
 </div>
-<aside class="ad noc" id="reklama" aria-label="Reklama">
+<aside class="ad noc" id="kilo-kavy" aria-label="Reklama">
 <canvas aria-hidden="true"></canvas>
 <div class="in">
 <small>Reklamní sdělení</small>
@@ -179,7 +179,7 @@ main .col{position:relative}
 </div>
 </article>
 
-<aside class="ad den" id="reklama-dole" aria-label="Reklama">
+<aside class="ad den" id="aeropressy" aria-label="Reklama">
 <div class="in">
 <div class="txt">
 <small>Reklamní sdělení</small>
@@ -226,7 +226,7 @@ $('.odpal').addEventListener('click',function(){odpal(14);var p=$('.pytel');p.cl
 var l=$('.lista'),zavreno=false,prvni=true;
 if('IntersectionObserver' in window){
  new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&prvni){prvni=false;o.disconnect();if(!klid)odpal(8)}},{threshold:.5}).observe($('.noc'));}
-function lista(){var a=$('#reklama').getBoundingClientRect(),d=$('#reklama-dole').getBoundingClientRect();l.classList.toggle('je',!zavreno&&a.bottom<0&&d.top>innerHeight)}
+function lista(){var a=$('#kilo-kavy').getBoundingClientRect(),d=$('#aeropressy').getBoundingClientRect();l.classList.toggle('je',!zavreno&&a.bottom<0&&d.top>innerHeight)}
 addEventListener('scroll',lista,{passive:true});addEventListener('resize',lista);lista();
 l.querySelector('button').addEventListener('click',function(){zavreno=true;l.classList.remove('je')});
 })();
