@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slečna vytáhla telefon a řekla…</title>
+<meta name="description" content="Osm minut po půlnoci, výběh s koňmi a jedna věta, která měla všechno vysvětlit.">
+<link rel="canonical" href="https://pikibop.com/slecna-vytahla-telefon">
+<meta property="og:url" content="https://pikibop.com/slecna-vytahla-telefon">
+<meta property="og:site_name" content="Pikibop">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:title" content="Slečna vytáhla telefon a řekla…">
+<meta property="og:description" content="Osm minut po půlnoci, výběh s koňmi a jedna věta, která měla všechno vysvětlit.">
+<link rel="icon" href="ikona.png">
+<meta property="og:image" content="https://pikibop.com/nahled-telefon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Odpálili ohňostroj vedle koní. Když za nimi přišli ze statku, slečna vytáhla telefon a řekla">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Jakarta;font-weight:400 800;font-display:swap;src:url(fonts/jakarta-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Jakarta;font-weight:400 800;font-display:swap;src:url(fonts/jakarta-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+:root{--piki:#6236F5;--bop:#FF5235;--krem:#FFF9EE;--noc:#1B1023;--sans:Jakarta,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--krem);color:var(--noc);font:19px/1.65 Georgia,serif}
+.col{max-width:660px;margin:0 auto;padding:0 20px}
+header.col{padding-top:22px}
+header img{display:block;width:112px;height:auto}
+h1,h2,.sans{font-family:var(--sans)}
+h1{font-size:clamp(35px,9.4vw,62px);line-height:1.06;letter-spacing:-.02em;word-spacing:.04em;font-weight:800;margin:30px 0 16px;text-wrap:balance}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.02em;font-weight:800;margin:46px 0 10px;scroll-margin-top:20px}
+p{margin:0 0 18px}
+a{color:inherit}
+.meta{font:500 15px/1.5 var(--sans);color:#665d6c;margin-bottom:28px}
+.perex{font-size:23px;line-height:1.5}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--piki);outline-offset:3px}
+
+.otazka{margin:34px 0 26px}
+.otazka p{font:800 clamp(27px,7vw,40px)/1.15 var(--sans);letter-spacing:-.025em;margin:0 0 20px;text-wrap:balance}
+.volba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.volba button{min-height:84px;border:0;border-radius:18px;font:800 26px/1 var(--sans);transition:opacity .2s,transform .15s}
+.volba button:active{transform:scale(.97)}
+.ano{background:var(--piki);color:#fff}.ne{background:var(--bop);color:var(--noc)}
+.volba button[aria-pressed=true]{outline:4px solid var(--noc);outline-offset:3px}
+.volba.hotovo button[aria-pressed=false]{opacity:.35}
+.volba+p{font:500 15px/1.5 var(--sans);letter-spacing:0;color:#665d6c;margin:14px 0 0;min-height:23px}
+
+.ad{position:relative;overflow:hidden;font-family:var(--sans);line-height:1.4}
+.ad small{display:block;font-size:14px;font-weight:500}
+.ad .cta{display:flex;align-items:center;justify-content:center;min-height:64px;padding:12px 26px;border-radius:16px;font-weight:800;font-size:20px;line-height:1.2;text-decoration:none;text-align:center}
+.ad h3{font-weight:800;letter-spacing:-.02em;word-spacing:.04em;line-height:1.04;margin:0;text-wrap:balance}
+.noc{background:var(--noc);color:var(--krem);margin:56px 0;min-height:100svh;display:grid}
+.noc canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.noc .in{position:relative;width:100%;max-width:1080px;margin:0 auto;padding:26px 20px 34px;display:grid;gap:20px;align-content:space-between;justify-items:center;text-align:center}
+.noc small{color:#cfc4d6}
+.noc h3{font-size:clamp(38px,10.5vw,76px)}
+.noc .pytel{display:block;height:min(34svh,430px);width:auto}
+.noc .cena{font-size:18px;margin:0;text-wrap:balance}
+.noc .cena strong{display:block;margin-bottom:6px;font-size:clamp(25px,6.8vw,34px);letter-spacing:-.02em;line-height:1.15}
+.noc .akce{display:grid;gap:12px;width:100%;max-width:430px}
+.noc .cta{background:var(--bop);color:var(--noc)}
+.noc .odpal{min-height:54px;border-radius:16px;border:2px solid #8a7a96;background:none;color:var(--krem);font-weight:700;font-size:18px}
+.noc .pytel.hop{animation:hop .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes hop{35%{transform:translateY(-18px) rotate(-2deg)}}
+.noc :focus-visible,.lista :focus-visible{outline-color:#fff}
+.den{background:var(--bop);color:var(--noc);margin:60px 0 0}
+.den .in{max-width:1080px;margin:0 auto;padding:30px 20px 44px;display:grid;gap:24px}
+.den h3{font-size:clamp(38px,10.4vw,60px)}
+.den p{font-size:20px;margin:0}
+.den .txt{display:grid;gap:18px}
+.karty{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.karta{display:flex;flex-direction:column;background:#fff;color:var(--noc);border-radius:20px;overflow:hidden;text-decoration:none}
+.karta img{display:block;width:100%;height:auto}
+.kt{display:flex;flex-direction:column;flex:1;padding:4px 14px 14px;font-size:16px}
+.kt b{font-size:19px;font-weight:800;line-height:1.2;margin-bottom:4px}
+.kt strong{font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:auto;padding-top:10px}
+.karta .cta{margin:0 10px 10px;min-height:54px;background:var(--noc);color:var(--krem)}
+
+.sdilet{margin:52px 0 0}
+.sdilet h2{margin-top:0;font-size:32px}
+.sdilet div{display:grid;gap:10px;margin-top:18px}
+.sdilet a,.sdilet button{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:16px;border:2px solid var(--noc);background:none;color:var(--noc);font:700 18px/1.2 var(--sans);text-decoration:none}
+.sdilet a:first-child{background:var(--noc);color:var(--krem)}
+
+.lista{position:fixed;z-index:5;left:0;right:0;bottom:0;background:var(--noc);color:var(--krem);font:500 15px/1.3 var(--sans);display:flex;align-items:center;gap:12px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #4a3c55;transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+.lista.je{transform:none;visibility:visible}
+.lista a{flex:1;display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.lista img{height:52px;width:auto}
+.lista span{flex:1;min-width:0}.lista i{display:block;font-style:normal;font-size:12px;color:#cfc4d6}
+.lista b{background:var(--bop);color:var(--noc);border-radius:12px;padding:13px 16px;font-weight:800}
+.lista button{border:0;background:none;color:#cfc4d6;min-height:44px;padding:0 4px;font-size:14px}
+.bok{display:none}
+@media(min-width:1180px){
+.lista{display:none}
+main .col{position:relative}
+.bok{display:block;position:absolute;top:0;bottom:0;width:220px;font-family:var(--sans)}
+.bok.vlevo{right:calc(100% + 16px)}.bok.vpravo{left:calc(100% + 16px)}
+.bok a{position:sticky;top:24px;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;text-decoration:none;padding:16px;line-height:1.25;font-size:16px}
+.bok small{font-size:13px;font-weight:500}
+.bok b{font-size:23px;font-weight:800;letter-spacing:-.02em;line-height:1.12;margin:10px 0 14px}
+.bok img{display:block;width:100%;height:auto}
+.bok strong{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:14px 0 12px}
+.bok i{font-style:normal;font-weight:800;font-size:18px;text-align:center;padding:15px 10px;border-radius:14px}
+.vlevo a{background:var(--noc);color:var(--krem)}.vlevo img{width:74%;margin:0 auto}.vlevo i{background:var(--bop);color:var(--noc)}
+.vpravo a{background:var(--bop);color:var(--noc)}.vpravo img{border-radius:14px}.vpravo i{background:var(--noc);color:var(--krem)}
+}
+@media(min-width:720px){
+.noc .in{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto auto 1fr;align-content:stretch;justify-items:start;text-align:left;column-gap:50px;padding:34px 30px}
+.noc small{grid-column:1/-1}.noc h3{grid-area:3/1}.noc .pytel{grid-area:2/2/6/3;height:min(72svh,640px);align-self:center;justify-self:center}
+.noc .spod{grid-area:4/1;display:grid;gap:22px;width:100%}
+.den .in{grid-template-columns:1fr 1.15fr;gap:44px;align-items:center;padding:60px 30px}.den h3{font-size:clamp(42px,5.2vw,60px)}.karty{gap:18px}
+.sdilet div{grid-template-columns:1fr 1fr 1fr}
+.lista{justify-content:center}.lista a{max-width:640px}}
+@media(max-width:719px){.noc .spod{display:grid;gap:16px;justify-items:center;width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.noc .pytel.hop{animation:none}.lista{transition:none}}
+.video{display:flex;align-items:center;justify-content:center;min-height:64px;margin:30px 0;padding:12px 22px;border-radius:16px;background:var(--piki);color:#fff;font:800 20px/1.25 var(--sans);text-align:center;text-decoration:none}
+.sdilet a,.sdilet button{text-align:center}
+.den .karty.jedna{grid-template-columns:1fr;max-width:420px;width:100%}
+.den .jedna img{width:52%;margin:22px auto 10px}
+</style>
+</head>
+<body>
+<header class="col"><img src="logo.webp" width="900" height="249" alt="Pikibop"></header>
+<main>
+<article>
+<div class="col">
+<h1>Slečna vytáhla telefon a řekla…</h1>
+<p class="meta">Pikibop, 1. ledna 2027</p>
+
+<p class="perex">…že už přece stojí mimo zónu, tak můžou.</p>
+
+<p>Aspoň tak to popisuje Statek U Roubené studny ve Chvaleticích u Protivína. Osm minut po půlnoci tam kamera míří na výběh s koňmi a za ohradou vybuchne ohňostroj. Podle statku ho odpálila parta, která přijela slavit Silvestra.</p>
+
+<a class="video" href="https://www.facebook.com/reel/1561764195795708">Podívat se na video statku na Facebooku</a>
+
+<p>Ta zóna opravdu existuje. Od prosince 2025 se pyrotechnika kromě nejslabší kategorie F1 <a href="https://www.pravniprostor.cz/clanky/spravni-pravo/silvestr-se-blizi-pozor-na-zmeny-v-pravni-uprave-zabavni-pyrotechniky">nesmí odpalovat do 250 metrů</a> od evidovaných chovů hospodářských zvířat, útulků, nemocnic nebo domovů pro seniory.</p>
+<p>Jestli ti lidé stáli uvnitř, nebo venku, nevíme. Známe jen to, co napsal statek. Policie si podle něj zapsala pár jmen a telefonů.</p>
+
+<h2>Zkusme jim na chvíli věřit</h2>
+<p>Dejme tomu, že měli pravdu. Že stáli o metr dál, než museli.</p>
+<p>Co přesně se tím metrem změnilo?</p>
+<p>Kůň neví, kde končí zákaz. Ví jen, že se nad ním roztrhla obloha a že kolem něj je plot.</p>
+
+<h2>Kousek místa za zákonem</h2>
+<p>Zákon neříká, co je slušné. Říká jen, za co už hrozí pokuta. Mezi tím je kus místa a v něm se pozná, jaký kdo je.</p>
+<p>Kdo řeší, jestli už stojí dost daleko, ten přece ví, že tam někdo je.</p>
+
+<section class="sdilet">
+<h2>Co byste jí odpověděli vy?</h2>
+<div>
+<a data-sit="threads" href="https://www.threads.net/intent/post?text=Co%20byste%20j%C3%AD%20odpov%C4%9Bd%C4%9Bli%3F&amp;url=https%3A%2F%2Fpikibop.com%2Fslecna-vytahla-telefon%3Futm_source%3Dthreads">Napsat na Threads</a>
+<a data-sit="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpikibop.com%2Fslecna-vytahla-telefon">Sdílet na Facebook</a>
+<button type="button" data-kopie>Zkopírovat odkaz</button>
+</div>
+</section>
+<p style="margin-top:34px">Před Silvestrem jsme položili jednu otázku všem, kdo ohňostroje odpalují: <a href="ohnostroje-kdo-je-kdo">Nechte lidi odpalovat ohňostroje. Aspoň uvidíme, kdo je kdo.</a></p>
+</div>
+</article>
+
+<aside class="ad den" id="reklama-dole" aria-label="Reklama">
+<div class="in">
+<div class="txt">
+<small>Reklamní sdělení</small>
+<h3>Do nového roku s kilem dobré kávy.</h3>
+<p>Brazílie Santos z e-shopu Kavárna na cestě.</p>
+</div>
+<div class="karty jedna">
+<a class="karta" rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/brazilie-santos/?baleni=1kg&amp;utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=telefon2027-dole&amp;utm_content=dole"><img src="santos-1kg.webp" width="643" height="1000" loading="lazy" alt="Sáček kávy Brazílie Santos, 1 kg"><span class="kt"><b>Brazílie Santos</b><span>1 kg</span><strong>780 Kč</strong></span><span class="cta">Koupit kilo kávy</span></a>
+</div>
+</div>
+</aside>
+</main>
+<script>
+(function(){
+/* Zdroj návštěvy (threads, facebook) se přenese do odkazů na e-shop. Nic se neukládá do prohlížeče. */
+var q=new URLSearchParams(location.search),z=(q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9._-]/g,'').slice(0,30);
+if(!z){var r='';try{r=new URL(document.referrer).hostname}catch(e){}
+ z=/(^|\.)threads\.(net|com)$/.test(r)?'threads':/(^|\.)(facebook|fb)\.com$/.test(r)?'facebook':''}
+if(z)document.querySelectorAll('a[rel=sponsored]').forEach(function(a){var u=new URL(a.href);u.searchParams.set('utm_source',z);a.href=u});
+document.querySelector('[data-kopie]').addEventListener('click',function(){var b=this;
+ (navigator.clipboard?navigator.clipboard.writeText('https://pikibop.com/slecna-vytahla-telefon'):Promise.reject()).then(function(){b.textContent='Zkopírováno'},function(){b.textContent='pikibop.com/slecna-vytahla-telefon'})});
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "becd80fbb70643f7828e958c88af6616"}'></script>
+</body>
+</html>
