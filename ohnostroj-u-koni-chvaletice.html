@@ -118,6 +118,20 @@ main .col{position:relative}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.noc .pytel.hop{animation:none}.lista{transition:none}}
 .video{display:flex;align-items:center;justify-content:center;min-height:64px;margin:30px 0;padding:12px 22px;border-radius:16px;background:var(--piki);color:#fff;font:800 20px/1.25 var(--sans);text-align:center;text-decoration:none}
 .sdilet a,.sdilet button{text-align:center}
+.hlas{margin:44px 0 0;scroll-margin-top:20px}
+.hlas h2{font-size:clamp(28px,7.4vw,40px);line-height:1.12;margin:0 0 20px;text-wrap:balance}
+.hlas .volba button{line-height:1.15;font-size:clamp(21px,5.8vw,26px);padding:12px}
+.hlas .volba button:disabled{cursor:default}
+.hlas [hidden]{display:none}
+.vysl{display:grid;gap:16px;font-family:var(--sans)}
+.vysl div{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:baseline}
+.vysl span{font-weight:700;font-size:19px;line-height:1.25}
+.vysl strong{font-weight:800;font-size:34px;line-height:1;letter-spacing:-.02em}
+.vysl i{grid-column:1/-1;height:20px;border-radius:10px;background:#ece3d6;overflow:hidden}
+.vysl i::before{content:"";display:block;height:100%;width:var(--p,0%);border-radius:10px;background:var(--b);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.hlas .stav{font:500 16px/1.5 var(--sans);color:#665d6c;margin:14px 0 0;min-height:24px}
+.hlas .pozvat{width:100%;min-height:58px;margin-top:14px;border-radius:16px;border:2px solid var(--noc);background:none;color:var(--noc);font:700 18px/1.2 var(--sans)}
+@media(prefers-reduced-motion:reduce){.vysl i::before{transition:none}}
 </style>
 </head>
 <body>
@@ -138,6 +152,20 @@ main .col{position:relative}
 
 <p>Ta zóna opravdu existuje. Od prosince 2025 se pyrotechnika kromě nejslabší kategorie F1 <a href="https://www.pravniprostor.cz/clanky/spravni-pravo/silvestr-se-blizi-pozor-na-zmeny-v-pravni-uprave-zabavni-pyrotechniky">nesmí odpalovat do 250 metrů</a> od evidovaných chovů hospodářských zvířat, útulků, nemocnic nebo domovů pro seniory.</p>
 <p>Jestli ti lidé stáli uvnitř, nebo venku, nevíme. Známe jen to, co napsal statek. Policie si podle něj zapsala pár jmen a telefonů.</p>
+
+<section class="hlas" id="hlasovani" data-clanek="ohnostroj-u-koni-chvaletice">
+<h2>Stačí stát mimo zónu, nebo měli jít od koní dál?</h2>
+<div class="volba">
+<button class="ano" type="button" data-volba="staci">Stačí to</button>
+<button class="ne" type="button" data-volba="dal">Měli jít dál</button>
+</div>
+<div class="vysl" hidden>
+<div data-v="staci" style="--b:var(--piki)"><span>Stačí to</span><strong></strong><i></i></div>
+<div data-v="dal" style="--b:var(--bop)"><span>Měli jít dál</span><strong></strong><i></i></div>
+</div>
+<p class="stav" role="status">Hlasujte a uvidíte, co si myslí ostatní.</p>
+<button class="pozvat" type="button" hidden>Zeptat se přátel</button>
+</section>
 
 </div>
 <aside class="ad noc" id="kilo-kavy" aria-label="Reklama">
@@ -200,13 +228,28 @@ main .col{position:relative}
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)},klid=matchMedia('(prefers-reduced-motion: reduce)').matches;
-/* Zdroj návštěvy (threads, facebook) se přenese do odkazů na e-shop. Nic se neukládá do prohlížeče. */
+/* Zdroj návštěvy (threads, facebook) se přenese do odkazů na e-shop. Do prohlížeče se ukládá jen to, jak kdo hlasoval. */
 var q=new URLSearchParams(location.search),z=(q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9._-]/g,'').slice(0,30);
 if(!z){var r='';try{r=new URL(document.referrer).hostname}catch(e){}
  z=/(^|\.)threads\.(net|com)$/.test(r)?'threads':/(^|\.)(facebook|fb)\.com$/.test(r)?'facebook':''}
 if(z)document.querySelectorAll('a[rel=sponsored]').forEach(function(a){var u=new URL(a.href);u.searchParams.set('utm_source',z);a.href=u});
 document.querySelector('[data-kopie]').addEventListener('click',function(){var b=this;
  (navigator.clipboard?navigator.clipboard.writeText('https://pikibop.com/ohnostroj-u-koni-chvaletice'):Promise.reject()).then(function(){b.textContent='Zkopírováno'},function(){b.textContent='pikibop.com/ohnostroj-u-koni-chvaletice'})});
+/* Hlasování */
+var h=$('#hlasovani'),id=h.dataset.clanek,klic='hlas:'+id,stav=h.querySelector('.stav'),tl=h.querySelectorAll('[data-volba]'),adresa='https://pikibop.com/'+id;
+function pamet(v){try{return v?localStorage.setItem(klic,v):localStorage.getItem(klic)}catch(e){}}
+function vysledek(d,moje){var s=0,r=h.querySelectorAll('[data-v]');r.forEach(function(e){s+=d[e.dataset.v]});if(!s)return;
+ var p=Math.round(d[r[0].dataset.v]/s*100);h.querySelector('.volba').hidden=true;h.querySelector('.vysl').hidden=false;h.querySelector('.pozvat').hidden=false;
+ r.forEach(function(e,i){var n=i?100-p:p;e.querySelector('strong').textContent=n+' %';requestAnimationFrame(function(){requestAnimationFrame(function(){e.querySelector('i').style.setProperty('--p',n+'%')})})});
+ stav.textContent='Hlasovali jste „'+h.querySelector('[data-v="'+moje+'"] span').textContent+'“. Celkem '+s.toLocaleString('cs')+(s===1?' hlas.':s<5?' hlasy.':' hlasů.')}
+function dotaz(o){return fetch('/api/hlasy'+(o?'':'?clanek='+id),o).then(function(r){if(!r.ok)throw r.status;return r.json()})}
+var uz=pamet();if(uz&&h.querySelector('[data-v="'+uz+'"]'))dotaz().then(function(d){vysledek(d.hlasy,uz)}).catch(function(){});
+tl.forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.volba;tl.forEach(function(t){t.disabled=true});stav.textContent='Ukládáme váš hlas.';
+ dotaz({method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({clanek:id,volba:v})}).then(function(d){pamet(v);vysledek(d.hlasy,v)}).catch(function(e){
+  tl.forEach(function(t){t.disabled=false});stav.textContent=e===429?'Z vašeho připojení už dnes přišlo hodně hlasů. Zkuste to prosím zítra.':'Hlas se nepodařilo uložit. Zkuste to prosím znovu.'})})});
+h.querySelector('.pozvat').addEventListener('click',function(){var b=this,u=adresa+'?utm_source=pratele#hlasovani',t=h.querySelector('h2').textContent;
+ if(navigator.share)navigator.share({text:t,url:u}).catch(function(){});
+ else(navigator.clipboard?navigator.clipboard.writeText(t+' '+u):Promise.reject()).then(function(){b.textContent='Odkaz zkopírován'},function(){b.textContent=adresa.slice(8)})});
 /* Tichý ohňostroj */
 var c=$('.noc canvas'),x=c.getContext('2d'),W,H,cast=[],rakety=[],bezi=0,barvy=['#FF5235','#8D6BFF','#D9A066','#FFB38A'];
 function rozmer(){var d=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
