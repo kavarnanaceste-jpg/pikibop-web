@@ -4,7 +4,10 @@ CREATE TABLE IF NOT EXISTS hlasy (clanek TEXT NOT NULL, volba TEXT NOT NULL, poc
 CREATE TABLE IF NOT EXISTS otisky (otisk TEXT PRIMARY KEY, den TEXT NOT NULL, pocet INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS sul (den TEXT PRIMARY KEY, hodnota TEXT NOT NULL);
 */
-const ANKETY = { 'ohnostroj-u-koni-chvaletice': ['staci', 'dal'] };
+const ANKETY = {
+  'ohnostroj-u-koni-chvaletice': ['staci', 'dal'],
+  'petarda-prorazila-diru-do-domu': ['zaplatit', 'nehoda'],
+};
 const STROP = 20; // hlasů z jednoho připojení k jednomu článku za den (mobilní sítě sdílejí adresu)
 
 const json = (data, status = 200) =>
