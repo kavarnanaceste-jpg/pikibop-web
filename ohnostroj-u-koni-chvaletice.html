@@ -131,6 +131,11 @@ main .col{position:relative}
 .vysl i::before{content:"";display:block;height:100%;width:var(--p,0%);border-radius:10px;background:var(--b);transition:width .8s cubic-bezier(.2,.8,.2,1)}
 .hlas .stav{font:500 16px/1.5 var(--sans);color:#665d6c;margin:14px 0 0;min-height:24px}
 .hlas .pozvat{width:100%;min-height:58px;margin-top:14px;border-radius:16px;border:2px solid var(--noc);background:none;color:var(--noc);font:700 18px/1.2 var(--sans)}
+.pokafi{display:grid;grid-template-columns:112px 1fr;gap:14px 16px;align-items:center;margin-top:22px;padding:16px;border-radius:20px;background:var(--bop);color:var(--noc);font:500 16px/1.35 var(--sans);text-decoration:none}
+.pokafi img{display:block;width:100%;height:auto;border-radius:14px}
+.pokafi small{display:block;font-size:13px}
+.pokafi b{display:block;font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
+.pokafi i{grid-column:1/-1;font-style:normal;font-weight:800;font-size:18px;text-align:center;padding:15px 10px;border-radius:14px;background:var(--noc);color:var(--krem)}
 @media(prefers-reduced-motion:reduce){.vysl i::before{transition:none}}
 </style>
 </head>
@@ -162,6 +167,7 @@ main .col{position:relative}
 </div>
 <p class="stav" role="status">Hlasujte a uvidíte, co si myslí ostatní.</p>
 <button class="pozvat" type="button" hidden>Zeptat se přátel</button>
+<a class="pokafi" hidden rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/brazilie-tarsila/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=telefon2027-hlasovani&amp;utm_content=hlasovani"><img src="tarsila-250g.webp" width="700" height="663" loading="lazy" alt="Káva Brazílie Tarsila, 250 g"><span><small>Reklamní sdělení</small><b>Ať hlasuješ jakkoli, na kafi se shodneme.</b><span>Brazílie Tarsila s tóny mléčné čokolády. 250&nbsp;g za 295&nbsp;Kč.</span></span><i>Koupit</i></a>
 </section>
 
 <p>Ta zóna opravdu existuje. Od prosince 2025 se pyrotechnika kromě nejslabší kategorie F1 <a href="https://www.pravniprostor.cz/clanky/spravni-pravo/silvestr-se-blizi-pozor-na-zmeny-v-pravni-uprave-zabavni-pyrotechniky">nesmí odpalovat do 250 metrů</a> od evidovaných chovů hospodářských zvířat, útulků, nemocnic nebo domovů pro seniory.</p>
@@ -239,9 +245,9 @@ document.querySelector('[data-kopie]').addEventListener('click',function(){var b
 var h=$('#hlasovani'),id=h.dataset.clanek,klic='hlas:'+id,stav=h.querySelector('.stav'),tl=h.querySelectorAll('[data-volba]'),adresa='https://pikibop.com/'+id;
 function pamet(v){try{return v?localStorage.setItem(klic,v):localStorage.getItem(klic)}catch(e){}}
 function vysledek(d,moje){var s=0,r=h.querySelectorAll('[data-v]');r.forEach(function(e){s+=d[e.dataset.v]});if(!s)return;
- var p=Math.round(d[r[0].dataset.v]/s*100);h.querySelector('.volba').hidden=true;h.querySelector('.vysl').hidden=false;h.querySelector('.pozvat').hidden=false;
+ var p=Math.round(d[r[0].dataset.v]/s*100);h.querySelector('.volba').hidden=true;h.querySelector('.vysl').hidden=false;h.querySelector('.pozvat').hidden=false;h.querySelector('.pokafi').hidden=false;
  r.forEach(function(e,i){var n=i?100-p:p;e.querySelector('strong').textContent=n+' %';requestAnimationFrame(function(){requestAnimationFrame(function(){e.querySelector('i').style.setProperty('--p',n+'%')})})});
- stav.textContent='Hlasovali jste „'+h.querySelector('[data-v="'+moje+'"] span').textContent+'“. Celkem '+s.toLocaleString('cs')+(s===1?' hlas.':s<5?' hlasy.':' hlasů.')}
+ stav.textContent='Hlasovali jste „'+h.querySelector('[data-v="'+moje+'"] span').textContent+'“.'}
 function dotaz(o){return fetch('/api/hlasy'+(o?'':'?clanek='+id),o).then(function(r){if(!r.ok)throw r.status;return r.json()})}
 var uz=pamet();if(uz&&h.querySelector('[data-v="'+uz+'"]'))dotaz().then(function(d){vysledek(d.hlasy,uz)}).catch(function(){});
 tl.forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.volba;tl.forEach(function(t){t.disabled=true});stav.textContent='Ukládáme váš hlas.';
