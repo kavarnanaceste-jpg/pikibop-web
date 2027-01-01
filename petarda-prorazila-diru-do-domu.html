@@ -138,6 +138,22 @@ main .col{position:relative}
 .pokafi b{display:block;font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
 .pokafi i{grid-column:1/-1;font-style:normal;font-weight:800;font-size:18px;text-align:center;padding:15px 10px;border-radius:14px;background:var(--noc);color:var(--krem)}
 @media(prefers-reduced-motion:reduce){.vysl i::before{transition:none}}
+@font-face{font-family:Archivo;font-weight:400 600;font-display:swap;src:url(fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Archivo;font-weight:400 600;font-display:swap;src:url(fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+.obchod{position:relative;margin-top:-1px;background:linear-gradient(var(--bop),#F8B79F 110px,#F3EEE4 250px,#fff 430px);color:#1C1B19;font:400 16px/1.45 Archivo,system-ui,sans-serif}
+.obchod .in{max-width:1080px;margin:0 auto;padding:190px 20px 64px}
+.obchod small{display:block;font-size:14px;text-align:center}
+.obchod .znak{display:block;width:150px;height:auto;margin:16px auto 26px}
+.obchod h2{font:600 clamp(32px,8.4vw,48px)/1.1 Archivo,system-ui,sans-serif;letter-spacing:-.015em;text-align:center;margin:0 0 12px;text-wrap:balance}
+.obchod .uvod{font-size:18px;text-align:center;max-width:520px;margin:0 auto 32px;text-wrap:balance}
+.obchod ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 12px}
+.obchod li a{display:block;text-decoration:none}
+.obchod li img{display:block;width:100%;height:auto;background:#F3EEE4;margin-bottom:12px}
+.obchod li b{display:block;font-weight:600;text-transform:uppercase;line-height:1.25}
+.obchod li span{display:block;color:#5f5b55;margin:5px 0 6px}
+.obchod li strong{font-weight:600;font-size:17px}
+.obchod .vstup{display:flex;align-items:center;justify-content:center;min-height:62px;max-width:460px;margin:38px auto 0;padding:12px 24px;border-radius:6px;background:#2D6A4F;color:#fff;font-weight:600;font-size:19px;text-decoration:none;text-align:center}
+@media(min-width:720px){.obchod ul{grid-template-columns:repeat(4,1fr);gap:20px}.obchod .in{padding-top:210px}}
 </style>
 </head>
 <body>
@@ -226,6 +242,22 @@ main .col{position:relative}
 </div>
 </div>
 </aside>
+<aside class="obchod" id="kavarna" aria-label="Reklama">
+<div class="in">
+<small>Reklamní sdělení</small>
+<img class="znak" src="kavarna-logo.svg" width="1657" height="856" loading="lazy" alt="Kavárna na cestě">
+<h2>Dočteno. Čas na kafe.</h2>
+<p class="uvod">Vyber si, na co máš chuť. Všechny čtyři kávy jsou po 250&nbsp;g.</p>
+<ul>
+<li><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/guatemala-el-sendero/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=petarda2027-konec-kava&amp;utm_content=konec-kava"><img src="guatemala-el-sendero.webp" width="600" height="600" loading="lazy" alt="Káva Guatemala El Sendero"><b>Guatemala El Sendero</b><span>Žluté jablko, med a sušená meruňka.</span><strong>325&nbsp;Kč</strong></a></li>
+<li><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/etiopie-banko-gotiti/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=petarda2027-konec-kava&amp;utm_content=konec-kava"><img src="etiopie-banko-gotiti.webp" width="600" height="600" loading="lazy" alt="Káva Etiopie Banko Gotiti"><b>Etiopie Banko Gotiti</b><span>Jahody, brusinky a bezový květ.</span><strong>355&nbsp;Kč</strong></a></li>
+<li><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/kolumbie-exotico/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=petarda2027-konec-kava&amp;utm_content=konec-kava"><img src="kolumbie-exotico.webp" width="600" height="600" loading="lazy" alt="Káva Kolumbie Exotico"><b>Kolumbie Exotico</b><span>Třešně, citron a šípek.</span><strong>340&nbsp;Kč</strong></a></li>
+<li><a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/etiopie-uraga/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=petarda2027-konec-kava&amp;utm_content=konec-kava"><img src="etiopie-uraga.webp" width="600" height="600" loading="lazy" alt="Káva Etiopie Uraga"><b>Etiopie Uraga</b><span>Bezový květ, černý rybíz a třešně.</span><strong>360&nbsp;Kč</strong></a></li>
+</ul>
+<a class="vstup" rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/?utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=petarda2027-konec&amp;utm_content=konec">Vejít do obchodu</a>
+</div>
+</aside>
+
 <aside class="lista" aria-label="Reklama">
 <a rel="sponsored" href="https://www.kavarnanaceste.cz/shop/kava/brazilie-santos/?baleni=1kg&amp;utm_source=pikibop&amp;utm_medium=banner&amp;utm_campaign=petarda2027-lista&amp;utm_content=lista"><img src="santos-1kg.webp" width="643" height="1000" alt=""><span><i>Reklamní sdělení</i>Brazílie Santos<br>1 kg za 780 Kč</span><b>Koupit</b></a>
 <button type="button">Zavřít</button>
