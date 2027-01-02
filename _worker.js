@@ -7,6 +7,7 @@ CREATE TABLE IF NOT EXISTS sul (den TEXT PRIMARY KEY, hodnota TEXT NOT NULL);
 const ANKETY = {
   'ohnostroj-u-koni-chvaletice': ['staci', 'dal'],
   'petarda-prorazila-diru-do-domu': ['zaplatit', 'nehoda'],
+  'chcete-vetsi-prsa': ['do-deseti', 'vic'],
 };
 const STROP = 20; // hlasů z jednoho připojení k jednomu článku za den (mobilní sítě sdílejí adresu)
 
